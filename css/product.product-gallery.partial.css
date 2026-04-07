@@ -3,39 +3,70 @@
   width: 100%;
   flex-direction: column;
   gap: 16px;
-  .product-gallery__main-image-wrap {
-    display: flex;
-    align-items: center;
-    position: relative;
-    .product-gallery__main-image {
-      aspect-ratio: 1 / 1;
-      width: 100%;
-      height: auto;
-      object-fit: cover;
-    }
-    .product-gallery__arrows {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      width: 100%;
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-    }
-  }
+}
+
+.product-gallery__main-image-wrap {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.product-gallery__main-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.product-gallery__arrows {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 0 8px;
+}
+
+.product-gallery__nav-button {
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.95);
+  cursor: pointer;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-gallery__thumbnails {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.product-gallery__thumbnail {
+  width: 72px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 16px;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.product-gallery__thumbnail--selected {
+  border-color: var(--black-border-color);
+}
+
+@media (min-width: 768px) {
   .product-gallery__thumbnails {
-    display: flex;
-    gap: 8px;
-    .product-gallery__thumbnail {
-      width: 13%;
-      aspect-ratio: 1 / 1;
-      height: auto;
-      object-fit: cover;
-      flex-shrink: 0;
-      cursor: pointer;
-      &.product-gallery__thumbnail--selected {
-        border: 1px solid var(--black-border-color);
-      }
-    }
+    justify-content: flex-start;
+  }
+
+  .product-gallery__thumbnail {
+    width: 90px;
   }
 }

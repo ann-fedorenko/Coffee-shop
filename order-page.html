@@ -1,6 +1,7 @@
 <!-- Дороблено by Anna Fedorenko -->
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,21 +9,24 @@
     <link rel="shortcut icon" href="#" type="image/x-icon">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
-    <script src="https://unpkg.com/htmx.org@1.9.10" integrity="sha384-D1Kt99CQMDuVetoL1lrYwg5t+9QdHe7NLX/SoJYkXDFfX37iInKRy5xLSi8nO7UC" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/htmx.org@1.9.10"
+        integrity="sha384-D1Kt99CQMDuVetoL1lrYwg5t+9QdHe7NLX/SoJYkXDFfX37iInKRy5xLSi8nO7UC"
+        crossorigin="anonymous"></script>
     <link rel="stylesheet" href="css/order-page.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./img/icons8-circled-b-50.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./img/icons8-circled-b-50.png" />
 </head>
+
 <body>
     <header class="header">
         <nav data-hx-trigger="load" data-hx-swap="outerHTML" data-hx-get="global.header-nav.partial.html"></nav>
     </header>
     <main class="main">
-        <div
-            data-hx-trigger="load"
-            data-hx-swap="outerHTML"
-            data-hx-get="order.main.partial.html"
-        ></div>
+        <div data-hx-trigger="load" data-hx-swap="outerHTML" data-hx-get="order.main.partial.html"></div>
     </main>
-    <footer class="footer" data-hx-trigger="load" data-hx-swap="outerHTML" data-hx-get="global.footer.partial.html"></footer>
+    <footer class="footer" data-hx-trigger="load" data-hx-swap="outerHTML" data-hx-get="global.footer.partial.html">
+    </footer>
     <script src="js/order-page.js"></script>
 </body>
+
 </html>

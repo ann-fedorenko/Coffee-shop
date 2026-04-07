@@ -1,10 +1,20 @@
+.product-content {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+}
+
 .product-details__content {
   display: flex;
   flex-direction: column;
   gap: var(--space-lg);
+}
 
-  @media (min-width: 768px) {
+@media (min-width: 768px) {
+  .product-details__content {
     flex-direction: row;
+    align-items: flex-start;
     gap: var(--space-sm);
   }
 }

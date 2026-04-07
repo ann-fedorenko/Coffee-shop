@@ -22,4 +22,19 @@
       color: var(--main-color);
     }
   }
+
+  .product-details__actions {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .product-details__quantity {
+    min-width: 160px;
+  }
+
+  .product__add-to-cart {
+    border: none;
+  }
 }
